@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Connect Four — Minimax AI</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="game">
+  <h1>Connect Four</h1>
+  <p class="sub">You vs. Minimax AI · Get 4 in a row to win</p>
+
+  <div class="score-bar">
+    <div class="score-item">You (Red) <span id="sc-human">0</span></div>
+    <div class="score-item">AI (Blue) <span id="sc-ai">0</span></div>
+    <div class="score-item">Draws <span id="sc-draw">0</span></div>
+  </div>
+
+  <div class="legend">
+    <span class="leg"><span class="dot r"></span>You (Red)</span>
+    <span class="leg"><span class="dot b"></span>AI (Blue)</span>
+  </div>
+
+  <div id="diff-wrap">
+    <label for="diff">AI difficulty:</label>
+    <select id="diff">
+      <option value="2">Easy</option>
+      <option value="4" selected>Medium</option>
+      <option value="6">Hard</option>
+    </select>
+  </div>
+
+  <div id="status">Your turn — click a column</div>
+
+  <div id="board-wrap">
+    <table id="board"></table>
+  </div>
+
+  <div id="btns">
+    <button id="reset-btn">↺ New game</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
